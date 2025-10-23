@@ -1,5 +1,5 @@
-# its DOSH
-Aint anything new really but IM doing my best that Im sure.👌<br/>
+# its Dosh ofcourse
+Aint anything new really but Im doing my best that Im sure.👌<br/>
 student at UICT Innovation college🏫<br/>
 Pretty good at designing websites and applications🧑‍💻<br/>
 Soon hitting the good stuff though💭 
